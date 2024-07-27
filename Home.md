@@ -1,5 +1,11 @@
 # Bienvenue sur le Wiki des PhysioPods !
 
+Ce document doit être la référence sur l'utilisation et la création de physiopods.
+
+# Utilisation
+Notre but est d'avoir un outil facile d'usage, qui ne demande pas de se plonger dans des pages de documentation, mais on va quand même faire quelques pages sur l'utilisation et le paramétrage.
+
+# Création
 Le but principal de ce wiki est de décrire et faciliter la création et la modification de physiopods.
 
 ## Création des boîtiers
