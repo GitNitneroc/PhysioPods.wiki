@@ -10,6 +10,7 @@ Le but principal de ce wiki est de décrire et faciliter la création et la modi
 
 ## Création des boîtiers
 Les fichiers permettant d'imprimer ou de faire imprimer en 3D les boîtiers sont inclus...
+Il est conseillé d'attendre d'avoir les composants pour lancer l'impression, afin de vérifier les dimensions des composants reçus : les anneaux de LEDs existent avec des tailles différentes en particulier. Les emplacements prévus sur le boîtier pourraient ne pas correspondre où devoir être ajustés.
 
 ## Electronique
 [[La page dédiée à l'assemblage électronique|Création Electronique]]
