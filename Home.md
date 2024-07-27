@@ -4,6 +4,8 @@ Le but principal de ce wiki est de décrire et faciliter la création et la modi
 
 ## Création des boîtiers
 ## Electronique
+[[La page dédiée à l'assemblage électronique|Création Electronique]]
+
 
 ## Modifications du programme
 ### Création d'un nouveau type de capteur
