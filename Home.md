@@ -15,7 +15,15 @@ Il est conseillé d'attendre d'avoir les composants pour lancer l'impression, af
 ## Electronique
 [[La page dédiée à l'assemblage électronique|Création Electronique]]
 
+## Programmer l'ESP32
 
-## Modifications du programme
-### Création d'un nouveau type de capteur
-### Création d'un nouveau mode de jeu
+# Comment ça marche ?
+Les Physiopods reposent sur des ESP32. De nombreuses options sont possibles (testé sur S3 par exemple), mais les tests ont surtout été faits sur des [ESP32-c3](https://www.espressif.com/en/products/socs/esp32-c3). Ces composants sont capables de créer un réseau wifi, ce qui permet à tous les pods de se connecter entre eux, mais aussi à l'utilisateur de se connecter. Il est alors redirigé vers l'interface utilisateur, qui va lui permettre d'interragir avec les pods (par exemple pour lancer une partie, ou pour consulter les scores).
+
+## Architecture générale
+Tous les pods sont interchangeables, mais le premier pod allumé va prendre un rôle différent et sera désigné comme ServerPod : c'est lui qui va créer le réseau wifi et c'est lui qui centralisera tout. Les autres pods seront des ClientPod et ne feront que recevoir des ordres du ServerPod (par exemple pour qu'il s'allume en vert clignotant), ou pour envoyer des informations au ServerPod (par exemple pour dire qu'il a été activé par le joueur).
+![architecture générale](https://github.com/user-attachments/assets/c193e19a-e7cc-404a-8e0a-291c4d4a0179)
+
+# Modifications du programme
+## Création d'un nouveau type de capteur
+## Création d'un nouveau mode de jeu
