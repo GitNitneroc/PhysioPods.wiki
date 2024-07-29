@@ -6,7 +6,7 @@ Vous pouvez utiliser la [Feuille de route des différents composants](https://li
 Pour acheter les différents composants, voici une [Liste d'achat AliExpress](https://www.aliexpress.com/p/wishlist/shareReflux.html?groupId=afP5eqgDhE6RQVqTO1i1rTBBvAYjB%2Fnj%2Bz6Nbt9ddoo%3D). Pensez à bien vérifier les caractéristiques des différents produits (valeur de résistance, nombre de led sur le ring, etc) selon les valeurs indiquées sur la feuille de route vue précédemment.
 
 # Instructions de montage du Pod
-NE PAS PREPARER LES ESP AVEC LEURS HEADERS AVANT QUE CE NE SOIT DEMANDE !!
+NE PAS PREPARER LES ESP AVEC LEURS HEADERS AVANT QUE CE NE SOIT DEMANDÉ !!
 
 ## Préparation de l'anneau de Leds :
 
@@ -31,27 +31,36 @@ NE PAS PREPARER LES ESP AVEC LEURS HEADERS AVANT QUE CE NE SOIT DEMANDE !!
 * Souder les headers au PCB ;
 * Oter l'ESP.
 
-## La résistance de 1M ohm :
+## La résistance de 1M ohm pour le Piezo :
 * Courber les deux pattes de la résistance pour former un U ;
-* Insérer la résistance dans son emplacement ;
+* Insérer la résistance dans son emplacement Piezo ;
 * Souder les pattes de la résistance ;
-* Couper avec une pince l'excédent
+* Couper avec une pince l'excédent.
+
+## La résistance de 1M ohm pour les Leds :
+* Courber les deux pattes de la résistance pour former un U ;
+* Insérer la résistance dans son emplacement Ring Led;
+* Souder les pattes de la résistance ;
+* Couper avec une pince l'excédent.
 
 ## L'anneau de Leds :
-* A l'emplacement prévu, souder le fil noir sur GND, le fil rouge sur 3,3v et le dernier fil coloré sur le pin 8 de l'ESP.
+* A l'emplacement prévu, souder le fil noir sur GND, le fil rouge sur 3,3v et le dernier fil coloré sur l'emplacement GPIO 8 dans l'espace de branchement Ring Led ;
+* Veiller à mettre de côté l'anneau de Leds et ses fils pour éviter d'emmêler les fils du Piezo dedans.
 
 ## Le capteur Piezo :
-* A l'emplacement prévu, souder le fil noir sur le GND restant et le fil rouge sur le pin 5 de l'ESP.
+* A l'emplacement prévu, souder le fil noir sur le GND restant et le fil rouge sur l'emplacement GPIO 0 dans l'espace de branchement Piezo.
 
-## Le connecteur de batterie :
-* A l'emplacement prévu, souder le connecteur coudé orienté vers l'extérieur du PCB.
+## Le connecteur de batterie (Optionnel) :
+* A l'emplacement prévu, souder le connecteur coudé orienté vers l'extérieur du PCB. Attention, le connecteur en plastique est sensible à la chaleur : ne pas rester trop longtemps à souder et attendre le refroidissement avant la seconde soudure.
+* Si vous n'avez pas opté pour un connecteur de batterie, soudez directement les fils de la batterie sur la borne correspondante.
 
 ## L'ESP :
-* Placer et souder l'ESP sur les headers précédement installés.
+* Placer et souder l'ESP sur les headers précédemment installés.
+* Couper avec une petite pince les extrémités des headers dépassant de la soudure.
 
 ## Le module de charge :
-* Placer et souder le module de charge sur les headers précédement installés ;
+* Placer et souder le module de charge sur les headers précédemment installés ;
 * Couper avec une petite pince les extrémités des headers dépassant de la soudure.
 
 ## L'interrupteur :
-* A l'emplacement prévu, souder l'interrupteur.
+* A l'emplacement prévu, souder l'interrupteur. Attention, l'intérieur de l'interrupteur est en plastique sensible à la chaleur : ne pas rester trop longtemps à souder et attendre le refroidissement entre chaque soudure.
