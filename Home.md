@@ -13,7 +13,7 @@ Les fichiers permettant d'imprimer ou de faire imprimer en 3D les boîtiers sont
 Il est conseillé d'attendre d'avoir les composants pour lancer l'impression, afin de vérifier les dimensions des composants reçus : les anneaux de LEDs existent avec des tailles différentes en particulier. Les emplacements prévus sur le boîtier pourraient ne pas correspondre où devoir être ajustés.
 
 ## Electronique
-[[La page dédiée à l'assemblage électronique|Création Electronique]]
+[[La page dédiée à l'assemblage électronique|1.-Création-Electronique]]
 
 ## Programmer l'ESP32
 
