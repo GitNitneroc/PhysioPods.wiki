@@ -27,6 +27,7 @@ Tous les pods sont interchangeables, mais le premier pod allumé va prendre un r
 # Modifications du programme
 ## Création d'un nouveau type de capteur
 ## Création d'un nouveau mode de jeu
+[[La page dédiée à la création d'un mode de jeu|Création Mode de Jeu]]
 
 * Ajouter le mode dans la page "ModeLaunchHandler.cpp" dans scr>handlers (include + ajouter le lancement du mode à la fin sur le même modèle que les autres modes)
 * Dans l'onglet scr>modes, créer deux fichier
