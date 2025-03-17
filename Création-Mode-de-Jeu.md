@@ -104,6 +104,6 @@ void FairyLightsMode::update() {
 On note l'usage de `ServerPod::getInstance()->peersNum` pour obtenir le nombre de pods connectés au serveur (0 => serveur seul)
 Pour allumer n'importe quel pod, on utilise `ServerPod::setPodLightState(uint8_t podId, bool state, CRGB color = CRGB::White, LightMode mode = LightMode::SIMPLE)`. Il faut noter que le podId du serveur est toujours 0 et que 255 désigne tous les pods ensemble. Donc `ServerPod::setPodLightState(255,false)` éteint tous les pods.
 
-...A continuer, désolé !
+Si un pod est appuyé, la méthode `onPodPressed(uint8_t id)` sera lancée, avec l'id du pod en paramètre. Le mode peut alors réagir en fonction.
 
 
